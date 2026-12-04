@@ -1,0 +1,20 @@
+{
+  "name": "testtools",
+  "package": "testtools",
+  "version": "1.0.0",
+  "title": "مكتبة testtools — مكتبة testtools للغة APL للغة APL",
+  "description": "مكتبة testtools للغة APL. كلمات عربية للغة APL تلف حزمة testtools.",
+  "entry": "testtools_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "testtools"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "testtools"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-testtools"
+}
