@@ -3,7 +3,7 @@
  "package": "testtools",
  "version": "1.0.0",
  "title": "مكتبة testtools للغة APL",
- "description": "مكتبة testtools للغة APL. كلمات عربية للغة APL تلف حزمة testtools.",
+ "description": "إضافات على إطار اختبار بايثون القياسي بأسماء عربية: التأكيدات والوسوم.",
  "entry": "testtools_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
